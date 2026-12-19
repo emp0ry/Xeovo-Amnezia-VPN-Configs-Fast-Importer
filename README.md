@@ -12,16 +12,17 @@
 
 <p align="center">
   <a href="https://github.com/emp0ry/Xeovo-Amnezia-VPN-Configs-Fast-Importer/releases/latest">
-    <img src="https://img.shields.io/github/v/release/emp0ry/Xeovo-Amnezia-VPN-Configs-Fast-Importer?logo=github&color=5865F2" alt="Latest Release">
+    <img src="https://shieldcn.dev/github/release/emp0ry/Xeovo-Amnezia-VPN-Configs-Fast-Importer/stable.svg?size=xs&amp;label=Release&amp;color=5865F2&amp;split=true&amp;labelColor=1f2937" alt="Latest Release">
   </a>
-  <a href="https://img.shields.io/github/downloads/emp0ry/Xeovo-Amnezia-VPN-Configs-Fast-Importer/total?color=ff6d00&label=Total%20Downloads">
-    <img src="https://img.shields.io/github/downloads/emp0ry/Xeovo-Amnezia-VPN-Configs-Fast-Importer/total?color=ff6d00&label=Total%20Downloads" alt="Total Downloads">
+  <a href="https://github.com/emp0ry/Xeovo-Amnezia-VPN-Configs-Fast-Importer/releases">
+    <img src="https://shieldcn.dev/github/downloads/emp0ry/Xeovo-Amnezia-VPN-Configs-Fast-Importer.svg?size=xs&amp;label=Total%20Downloads&amp;color=ff6d00&amp;split=true&amp;labelColor=1f2937" alt="Total Downloads">
   </a>
   <a href="https://www.python.org/">
-    <img src="https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white" alt="Python Version">
+    <img src="https://shieldcn.dev/badge/Python-3.8%2B-3776AB.svg?size=xs&amp;logo=python&amp;logoColor=white" alt="Python Version">
   </a>
+  <img alt="Views" src="https://shieldcn.dev/views/repo/emp0ry/Xeovo-Amnezia-VPN-Configs-Fast-Importer.svg?size=xs&amp;label=Views&amp;color=2563eb&amp;split=true&amp;labelColor=1f2937">
   <a href="LICENSE">
-    <img src="https://img.shields.io/github/license/emp0ry/Xeovo-Amnezia-VPN-Configs-Fast-Importer?color=00C853" alt="License: MIT">
+    <img src="https://shieldcn.dev/github/license/emp0ry/Xeovo-Amnezia-VPN-Configs-Fast-Importer.svg?size=xs&amp;label=License&amp;color=00C853&amp;split=true&amp;labelColor=1f2937" alt="License: MIT">
   </a>
 </p>
 
